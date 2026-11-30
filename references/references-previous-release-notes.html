@@ -911,6 +911,13 @@
               <ul class="toc__menu">
   <li><a href="#previous-release-notes">Previous Release Notes</a>
     <ul>
+      <li><a href="#26010---05102026">26.0.10 - 05/10/2026</a>
+        <ul>
+          <li><a href="#enhancements-26010">Enhancements</a></li>
+          <li><a href="#bug-fixes-26010">Bug Fixes</a></li>
+          <li><a href="#notes-26010">Notes</a></li>
+        </ul>
+      </li>
       <li><a href="#2606---06302026">26.0.6 - 06/30/2026</a>
         <ul>
           <li><a href="#enhancements">Enhancements</a></li>
@@ -1227,6 +1234,30 @@
           </aside>
         
         <h2 id="previous-release-notes">Previous Release Notes</h2>
+
+<h3 id="26010---05102026">26.0.10 - 05/10/2026</h3>
+
+<h4 id="enhancements-26010">Enhancements</h4>
+<ul>
+  <li>[Comparison] File content is now included in comparison results.</li>
+  <li>[Comparison] Test suites are sorted by name in reports; suite start time is now shown in print reports.</li>
+  <li>[Pipeline] Pipeline dashboard now shows the status of the connected BAW server before running.</li>
+  <li>[Pipeline] Pipelines now support webhooks — BAW can automatically trigger a pipeline build when a snapshot is pushed to Git.</li>
+  <li>[Administration] When removing a user, shared resources can now be transferred to another team. The transfer option is hidden if no shared resources exist.</li>
+</ul>
+
+<h4 id="bug-fixes-26010">Bug Fixes</h4>
+<ul>
+  <li>[Comparison] Error Boundary Event's attached node is now correctly shown in Service Flow and Client-side Human Service comparison results.</li>
+  <li>[Comparison] Gateway decision conditions (General tab and Decisions tab) are now included in comparison results.</li>
+  <li>[Plugin] The "Track" field value is no longer cleared when clicking "Load Snapshots" in the WebPD COMPARISON tab.</li>
+</ul>
+
+<h4 id="notes-26010">Notes</h4>
+<ul>
+  <li>This release includes a database change: a new column <code>webhook_secret</code> has been added to the <code>pipeline</code> table. Please run the migration script for your database (MySQL, PostgreSQL, Db2, Oracle, or H2) using the Migrate Database Schema page, or ask your DBA to apply it.</li>
+  <li>IDA supports Spring Framework v6 (Java 17) and Spring Framework v5 (Java 8). See <a href="../installation/installation-installing-ida-application-java17.html">Installing IDA Application on Java 17</a>.</li>
+</ul>
 
 <h3 id="2606---06302026">26.0.6 - 06/30/2026</h3>
 
